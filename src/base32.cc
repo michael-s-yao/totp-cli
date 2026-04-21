@@ -1,5 +1,6 @@
 // Copyright 2026 Michael Yao @michael-s-yao
 #include "src/base32.h"
+#include <cstdint>
 #include <string>
 #include <vector>
 

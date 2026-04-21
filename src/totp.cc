@@ -1,5 +1,6 @@
 // Copyright 2026 Michael Yao @michael-s-yao
 #include <openssl/hmac.h>
+#include <cstdint>
 #include <vector>
 #include "src/totp.h"
 

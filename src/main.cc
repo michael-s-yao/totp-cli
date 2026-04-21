@@ -1,5 +1,6 @@
 // Copyright 2026 Michael Yao @michael-s-yao
 #include <time.h>
+#include <cstdint>
 #include <cstdio>
 #include <string>
 #include <vector>

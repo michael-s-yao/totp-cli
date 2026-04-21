@@ -1,6 +1,7 @@
 // Copyright 2026 Michael Yao @michael-s-yao
 #pragma once
 
+#include <cstdint>
 #include <string>
 #include <vector>
 
